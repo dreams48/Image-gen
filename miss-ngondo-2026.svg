@@ -4,15 +4,15 @@
   - Calque "fond" : fond bleu (supprimez-le pour un fond transparent)
   - Calque "couronne" : couronne vectorielle (couleur via la variable fill/stroke)
   - Calque "textes" : vrais textes éditables (double-cliquez dans Inkscape / Illustrator / Figma)
-  Polices utilisées (gratuites, Google Fonts) : Great Vibes, Playfair Display
+  Polices utilisées (gratuites, Google Fonts) : Alex Brush, Playfair Display
 -->
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="640" viewBox="0 0 600 640">
   <defs>
     <style>
-      @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&amp;family=Playfair+Display:wght@500;700&amp;display=swap');
+      @import url('https://fonts.googleapis.com/css2?family=Alex+Brush&amp;family=Playfair+Display:wght@500;700&amp;display=swap');
       .blanc  { fill: #ffffff; }
       .trait  { fill: none; stroke: #ffffff; stroke-linejoin: round; stroke-linecap: round; }
-      .miss   { font-family: 'Great Vibes', 'Brush Script MT', cursive; font-size: 190px; fill: #ffffff; }
+      .miss   { font-family: 'Alex Brush', 'Great Vibes', 'Brush Script MT', cursive; font-size: 215px; fill: #ffffff; }
       .ngondo { font-family: 'Playfair Display', 'Didot', 'Bodoni MT', Georgia, serif; font-weight: 700; font-size: 150px; fill: #ffffff; letter-spacing: 2px; }
       .annee  { font-family: 'Playfair Display', 'Didot', 'Bodoni MT', Georgia, serif; font-weight: 500; font-size: 60px; fill: #ffffff; letter-spacing: 10px; }
     </style>
@@ -58,7 +58,7 @@
 
   <!-- ===== TEXTES (éditables) ===== -->
   <g id="textes">
-    <text id="texte-miss"   class="miss"   x="300" y="355" text-anchor="middle">Miss</text>
+    <text id="texte-miss"   class="miss"   x="300" y="362" text-anchor="middle">Miss</text>
     <text id="texte-ngondo" class="ngondo" transform="translate(300 505) scale(0.8 1)" x="0" y="0" text-anchor="middle">NGONDO</text>
     <text id="texte-annee"  class="annee"  x="300" y="590" text-anchor="middle">2026</text>
   </g>
