@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Miss NGONDO 2026 — logo modifiable
+  - Calque "fond" : fond bleu (supprimez-le pour un fond transparent)
+  - Calque "couronne" : couronne vectorielle (couleur via la variable fill/stroke)
+  - Calque "textes" : vrais textes éditables (double-cliquez dans Inkscape / Illustrator / Figma)
+  Polices utilisées (gratuites, Google Fonts) : Great Vibes, Playfair Display
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="640" viewBox="0 0 600 640">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&amp;family=Playfair+Display:wght@500;700&amp;display=swap');
+      .blanc  { fill: #ffffff; }
+      .trait  { fill: none; stroke: #ffffff; stroke-linejoin: round; stroke-linecap: round; }
+      .miss   { font-family: 'Great Vibes', 'Brush Script MT', cursive; font-size: 190px; fill: #ffffff; }
+      .ngondo { font-family: 'Playfair Display', 'Didot', 'Bodoni MT', Georgia, serif; font-weight: 700; font-size: 150px; fill: #ffffff; letter-spacing: 2px; }
+      .annee  { font-family: 'Playfair Display', 'Didot', 'Bodoni MT', Georgia, serif; font-weight: 500; font-size: 60px; fill: #ffffff; letter-spacing: 10px; }
+    </style>
+    <radialGradient id="degradeBleu" cx="50%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#3d7fd6"/>
+      <stop offset="100%" stop-color="#14408f"/>
+    </radialGradient>
+  </defs>
+
+  <!-- ===== FOND (supprimer ce calque pour un fond transparent) ===== -->
+  <g id="fond">
+    <rect width="600" height="640" fill="url(#degradeBleu)"/>
+  </g>
+
+  <!-- ===== COURONNE ===== -->
+  <g id="couronne" transform="translate(300 18)">
+    <!-- Corps de la couronne (5 pointes) -->
+    <path class="trait" stroke-width="5"
+          d="M-92 132 L-104 70 L-62 104 L-48 52 L-22 98 L0 34 L22 98 L48 52 L62 104 L104 70 L92 132 Z"/>
+    <!-- Contour intérieur décoratif -->
+    <path class="trait" stroke-width="2"
+          d="M-82 124 L-90 88 L-58 114 L-46 70 L-20 110 L0 54 L20 110 L46 70 L58 114 L90 88 L82 124 Z"/>
+    <!-- Perles au sommet des pointes -->
+    <circle class="blanc" cx="-104" cy="66" r="7"/>
+    <circle class="blanc" cx="-48"  cy="47" r="7"/>
+    <circle class="blanc" cx="48"   cy="47" r="7"/>
+    <circle class="blanc" cx="104"  cy="66" r="7"/>
+    <!-- Ornement central (losange + perle) -->
+    <path class="blanc" d="M0 6 L9 20 L0 34 L-9 20 Z"/>
+    <circle class="blanc" cx="0" cy="0" r="5"/>
+    <!-- Joyaux sur le corps -->
+    <path class="blanc" d="M0 74 L7 86 L0 98 L-7 86 Z"/>
+    <circle class="blanc" cx="-44" cy="98" r="4"/>
+    <circle class="blanc" cx="44"  cy="98" r="4"/>
+    <!-- Bandeau -->
+    <rect class="trait" stroke-width="5" x="-96" y="132" width="192" height="22" rx="4"/>
+    <circle class="blanc" cx="-64" cy="143" r="4"/>
+    <circle class="blanc" cx="-32" cy="143" r="4"/>
+    <path   class="blanc" d="M0 135 L8 143 L0 151 L-8 143 Z"/>
+    <circle class="blanc" cx="32"  cy="143" r="4"/>
+    <circle class="blanc" cx="64"  cy="143" r="4"/>
+  </g>
+
+  <!-- ===== TEXTES (éditables) ===== -->
+  <g id="textes">
+    <text id="texte-miss"   class="miss"   x="300" y="355" text-anchor="middle">Miss</text>
+    <text id="texte-ngondo" class="ngondo" transform="translate(300 505) scale(0.8 1)" x="0" y="0" text-anchor="middle">NGONDO</text>
+    <text id="texte-annee"  class="annee"  x="300" y="590" text-anchor="middle">2026</text>
+  </g>
+
+  <!-- ===== LIGNES de part et d'autre de l'année ===== -->
+  <g id="lignes">
+    <line class="trait" stroke-width="3" x1="60"  y1="570" x2="195" y2="570"/>
+    <line class="trait" stroke-width="3" x1="405" y1="570" x2="540" y2="570"/>
+  </g>
+</svg>
