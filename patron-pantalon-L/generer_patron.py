@@ -495,14 +495,14 @@ def dessiner_piece(c, M, pc, dx, dy, s=1.0, detail=True):
     lx, ly = pc.label_at[0] + dx, pc.label_at[1] + dy
     X, Y = M(lx, ly)
     if s == 1:
-        big = 15 if pc.num <= 3 else 9
+        big = 15 if getattr(pc, "grand", pc.num <= 3) else 9
         c.setFont("DVB", big)
         c.drawCentredString(X, Y, f"{pc.num}  {pc.nom}")
         c.setFont("DV", big * 0.6)
         c.drawCentredString(X, Y - big * 1.1, "Taille L")
         c.drawCentredString(X, Y - big * 1.9, pc.coupe)
-        if pc.num <= 3:
-            c.drawCentredString(X, Y - big * 2.7, "Marges incluses : 1 cm (ourlet 4 cm)")
+        if getattr(pc, "grand", pc.num <= 3):
+            c.drawCentredString(X, Y - big * 2.7, getattr(pc, "marges", "Marges incluses : 1 cm (ourlet 4 cm)"))
     else:
         c.setFont("DVB", 6)
         c.drawCentredString(X, Y, f"{pc.num}")
